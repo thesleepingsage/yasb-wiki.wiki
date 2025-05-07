@@ -1,1 +1,1 @@
-Welcome to the yasb-wiki wiki!
+Welcome to the wiki!
